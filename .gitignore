@@ -1,0 +1,11 @@
+# Environments
+venv/
+.env
+__pycache__/
+
+# Data 
+data/*
+!data/.keep
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
